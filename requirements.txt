@@ -1,0 +1,26 @@
+# Mining Incident Severity Predictor - pinned dependency stack
+#
+# Compatibility matrix verified to work together:
+#   xgboost  2.1.x  - bracket base_score notation patched in evaluate.py
+#   shap     0.46.x - TreeExplainer compatible with XGBoost 2.x Booster JSON
+#   sklearn  1.4.x  - TimeSeriesSplit API stable, no breaking changes
+#   numpy    1.26.x - required by shap 0.46; numpy 2.x breaks some shap builds
+
+# Core ML
+xgboost>=2.0.3,<2.2.0
+shap>=0.45.0,<0.47.0
+scikit-learn>=1.3.2,<1.5.0
+
+# Data
+pandas>=2.0.3,<2.3.0
+numpy>=1.24.0,<2.0.0
+
+# Visualisation
+matplotlib>=3.7.0,<3.10.0
+seaborn>=0.12.2,<0.14.0
+
+# Utilities
+joblib>=1.3.0,<1.5.0
+
+# App
+streamlit>=1.32.0,<1.40.0
